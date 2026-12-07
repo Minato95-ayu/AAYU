@@ -1,3 +1,5 @@
+> **Active Compiler & Silicon Runtime:** Looking for the Rust + LLVM/Cranelift AAYU compiler, `silicon-vm` JIT, and v1.5.0 toolchain? Visit **[Minato95-ayu/INTENT-TO-SILICON](https://github.com/Minato95-ayu/INTENT-TO-SILICON)**.
+
 # AAYU Programming Language
 
 <div align="center">
